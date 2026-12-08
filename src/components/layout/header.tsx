@@ -86,7 +86,7 @@ export function Header({ lang, dict }: HeaderProps) {
 
             {/* WhatsApp */}
             <a
-              href="https://wa.me/393508410749"
+              href="https://wa.me/33758465191"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-1.5 text-sm font-medium text-pine hover:text-pine-deep transition-colors"
@@ -203,7 +203,7 @@ export function Header({ lang, dict }: HeaderProps) {
 
               {/* WhatsApp */}
               <a
-                href="https://wa.me/393508410749"
+                href="https://wa.me/33758465191"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-sm font-medium text-pine hover:text-pine-deep transition-colors py-2"
